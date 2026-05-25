@@ -1,0 +1,8 @@
+config:
+  pulumi-fundamentals:frontendPort: "3001"
+  pulumi-fundamentals:backendPort: "3000"
+  pulumi-fundamentals:mongoPort: "27017"
+  pulumi-fundamentals:mongoHost: mongodb://mongo:27017
+  pulumi-fundamentals:database: cart
+  pulumi-fundamentals:nodeEnvironment: development
+  pulumi-fundamentals:protocol: http://
